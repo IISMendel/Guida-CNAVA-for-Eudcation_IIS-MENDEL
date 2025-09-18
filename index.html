@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guida passo-passo — Canva for Education (Docenti)</title>
+  <meta name="description" content="Guida operativa per docenti: cos'è Canva, perché usarlo a scuola, come registrarsi con mail istituzionale e ottenere l'upgrade gratuito Canva for Education. Inclusi percorsi per nuovi utenti e già registrati, documenti richiesti, FAQ e stampa PDF." />
+  <style>
+    :root{
+      --bg: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 30%, #f0f9ff 100%);
+      --panel: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #0ea5e9;
+      --accent-strong: #0284c7;
+      --accent-light: #7dd3fc;
+      --ok: #10b981;
+      --ok-light: #6ee7b7;
+      --warn: #f59e0b;
+      --warn-light: #fbbf24;
+      --danger: #ef4444;
+      --purple: #8b5cf6;
+      --purple-light: #c4b5fd;
+      --shadow: 0 10px 30px rgba(0,0,0,.1);
+      --shadow-colored: 0 10px 30px rgba(14, 165, 233, 0.15);
+      --radius: 20px;
+      --radius-sm: 16px;
+      --gap: 20px;
+      --maxw: 1100px;
+    }
+    
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";
+      position: relative;
+    }
+    
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: 
+        radial-gradient(circle at 20% 20%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(16, 185, 129, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 60%, rgba(14, 165, 233, 0.08) 0%, transparent 50%);
+      z-index: -1;
+      animation: float 20s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-20px) rotate(2deg); }
+    }
+    
+    a{color:var(--accent-strong);text-decoration:none;transition: all 0.3s ease;}
+    a:hover{text-decoration:underline; color: var(--accent);}
+    
+    .wrap{max-width:var(--maxw);margin:auto;padding:24px}
+    
+    header.hero{
+      position:sticky;
+      top:0;
+      z-index:50;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: saturate(140%) blur(10px);
+      border-bottom: 1px solid rgba(14, 165, 233, 0.2);
+    }
+    
+    header .bar{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:space-between;
+      padding:16px 24px;
+      border-radius:var(--radius)
+    }
+    
+    .brand{display:flex;gap:16px;align-items:center}
+    
+    .logo{
+      width:48px;
+      height:48px;
+      border-radius:16px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--purple) 50%, var(--ok) 100%);
+      box-shadow: 0 8px 20px rgba(14, 165, 233, 0.4);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .logo::before {
+      content: '🎨';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 24px;
+    }
+    
+    .title{font-weight:800;letter-spacing:.3px; font-size: 18px; color: var(--accent-strong);}
+    .brand .muted { color: var(--muted); font-size: 14px; }
+    
+    nav.toc{display:flex;gap:12px;flex-wrap:wrap; margin-top: 10px;}
+    nav.toc a{
+      padding:10px 16px;
+      border-radius:25px;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.1), rgba(139, 92, 246, 0.1));
+      border: 2px solid rgba(14, 165, 233, 0.2);
+      transition: all 0.3s ease;
+      font-weight: 600;
+    }
+    nav.toc a:hover{
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.2), rgba(139, 92, 246, 0.2));
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(14, 165, 233, 0.3);
+    }
+    
+    .panel{
+      background: var(--panel);
+      border: 2px solid rgba(14, 165, 233, 0.1);
+      box-shadow: var(--shadow-colored);
+      border-radius: var(--radius);
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .panel::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--purple) 50%, var(--ok) 100%);
+    }
+    
+    h1{
+      font-size:clamp(28px,3vw,38px);
+      margin:0 0 16px;
+      background: linear-gradient(135deg, var(--accent-strong) 0%, var(--purple) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    h2{
+      font-size:clamp(22px,2.2vw,28px);
+      margin:32px 0 16px;
+      color: var(--accent-strong);
+      position: relative;
+      padding-left: 20px;
+    }
+    
+    h2::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--purple));
+    }
+    
+    h3{
+      font-size:20px;
+      margin:24px 0 12px;
+      color: var(--purple);
+    }
+    
+    p{margin:0 0 16px; line-height: 1.7;}
+    .muted{color:var(--muted)}
+    
+    .callout{
+      display:flex;
+      gap:16px;
+      padding:20px;
+      border-radius:18px;
+      border: 2px solid;
+      margin: 20px 0;
+      position: relative;
+      font-weight: 500;
+    }
+    
+    .callout::before {
+      content: '';
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .callout {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.1), rgba(125, 211, 252, 0.1));
+      border-color: var(--accent-light);
+      padding-left: 56px;
+    }
+    
+    .callout::before {
+      content: 'ℹ️';
+      background: var(--accent);
+      color: white;
+    }
+    
+    .callout.ok{
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(110, 231, 183, 0.1));
+      border-color: var(--ok-light);
+    }
+    
+    .callout.ok::before {
+      content: '✅';
+      background: var(--ok);
+    }
+    
+    .callout.warn{
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(251, 191, 36, 0.1));
+      border-color: var(--warn-light);
+    }
+    
+    .callout.warn::before {
+      content: '⚠️';
+      background: var(--warn);
+    }
+    
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:12px;
+      padding:14px 20px;
+      border-radius:16px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--purple) 100%);
+      color:#fff;
+      border:none;
+      font-weight:700;
+      box-shadow: 0 8px 20px rgba(14, 165, 233, 0.4);
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+    
+    .btn:hover{
+      transform: translateY(-3px);
+      box-shadow: 0 12px 25px rgba(14, 165, 233, 0.5);
+      text-decoration: none;
+    }
+    
+    .btn.secondary{
+      background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(240, 249, 255, 0.9));
+      border: 2px solid var(--accent-light);
+      color: var(--accent-strong);
+      box-shadow: 0 5px 15px rgba(14, 165, 233, 0.2);
+    }
+    
+    .btn.secondary:hover {
+      background: linear-gradient(135deg, rgba(240, 249, 255, 0.95), rgba(224, 242, 254, 0.95));
+    }
+    
+    .steps{counter-reset:step; margin: 24px 0;}
+    .steps li{
+      list-style:none;
+      margin:16px 0;
+      padding:20px;
+      border-radius:18px;
+      border: 2px solid rgba(14, 165, 233, 0.2);
+      background: linear-gradient(135deg, rgba(255,255,255,0.8), rgba(240, 249, 255, 0.3));
+      position: relative;
+      padding-left: 70px;
+      transition: all 0.3s ease;
+    }
+    
+    .steps li:hover {
+      transform: translateX(8px);
+      border-color: var(--accent-light);
+    }
+    
+    .steps li::before{
+      counter-increment:step;
+      content:counter(step);
+      position: absolute;
+      left: 20px;
+      top: 20px;
+      display:inline-grid;
+      place-items:center;
+      width:36px;
+      height:36px;
+      border-radius:50%;
+      background: linear-gradient(135deg, var(--accent), var(--purple));
+      color:#fff;
+      font-weight:800;
+      font-size: 18px;
+      box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+    }
+    
+    .doclist {
+      margin: 20px 0;
+    }
+    
+    .doclist li{
+      margin:12px 0;
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(110, 231, 183, 0.05));
+      border-left: 4px solid var(--ok);
+      position: relative;
+      padding-left: 50px;
+    }
+    
+    .doclist li::before {
+      content: '📌';
+      position: absolute;
+      left: 16px;
+      top: 16px;
+      font-size: 18px;
+    }
+    
+    footer{margin:32px 0 48px;color:var(--muted);font-size:14px}
+    footer .panel {
+      text-align: center;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.05), rgba(139, 92, 246, 0.05));
+      border: 2px solid rgba(14, 165, 233, 0.1);
+    }
+    
+    /* Animazioni aggiuntive */
+    .panel {
+      animation: slideUp 0.6s ease-out;
+    }
+    
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    /* Responsive migliorato */
+    @media (max-width: 768px) {
+      .brand { flex-direction: column; gap: 8px; text-align: center; }
+      nav.toc { justify-content: center; }
+      .steps li { padding-left: 24px; }
+      .steps li::before { display: none; }
+      .doclist li { padding-left: 24px; }
+      .doclist li::before { display: none; }
+      .callout { padding-left: 24px; }
+      .callout::before { display: none; }
+    }
+    
+    @media print{
+      body::before { display: none; }
+      header.hero{position:static;background:#fff; border: none;}
+      nav.toc{display:none}
+      body{background:#fff !important;color:#000}
+      .panel{box-shadow:none;border:1px solid #ddd}
+      .btn{display:none}
+      h1, h2 { color: #000 !important; -webkit-text-fill-color: initial !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap bar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="title">Guida docenti • Canva for Education</div>
+          <div class="muted">Registrazione, verifica e attivazione</div>
+        </div>
+      </div>
+      <div>
+        <a class="btn" href="https://www.canva.com/education/" target="_blank" rel="noopener">🚀 Apri "Get Verified"</a>
+      </div>
+    </div>
+    <div class="wrap" style="padding-top:0;padding-bottom:16px">
+      <nav class="toc">
+        <a href="#cos-serve">🎯 Cos'è e perché usarlo</a>
+        <a href="#arrivare">🔗 Come arrivare</a>
+        <a href="#chi">👩‍🏫 Chi può richiederlo</a>
+        <a href="#documenti">📄 Documenti</a>
+        <a href="#nuovo">🆕 Percorso A (nuovi)</a>
+        <a href="#esist">🔄 Percorso B (già iscritti)</a>
+        <a href="#dopo">✨ Dopo l'attivazione</a>
+        <a href="#faq">❓ FAQ</a>
+        <a href="#stampa">🖨️ Stampa/PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel">
+      <h1>🎨 Canva for Education (gratuito) — Guida passo-passo</h1>
+      <div class="callout ok" role="status">
+        <div><strong>Obiettivo:</strong> ottenere l'upgrade gratuito a Canva for Education, mantenendo eventuali progetti esistenti e con accesso ai contenuti premium.</div>
+      </div>
+
+      <div class="callout warn" role="important">
+        <div><strong>⚠️ IMPORTANTE:</strong> Canva for Education <strong>gratuito è disponibile SOLO per docenti verificati</strong>. Gli studenti e le famiglie non possono richiedere autonomamente questo piano. I docenti verificati possono poi invitare studenti nelle proprie classi digitali.</div>
+      </div>
+
+      <h2 id="cos-serve">1) Cos'è Canva e perché usarlo a scuola</h2>
+      <p><strong>Canva</strong> è una piattaforma di progettazione grafica per creare presentazioni, infografiche, loghi, poster, video e molto altro con modelli pronti all'uso. Con <strong>Canva for Education</strong> i docenti ottengono gratuitamente strumenti premium e funzionalità collaborative.</p>
+      <ul class="doclist">
+        <li><strong>Docenti verificati:</strong> accesso gratuito completo per creare presentazioni, mappe concettuali, schede operative, rubriche, poster per eventi, verifiche e tutto il contenuto premium.</li>
+        <li><strong>Studenti:</strong> possono partecipare ai lavori di gruppo, creare presentazioni e prodotti finali <em>solo se invitati dal docente</em> all'interno della classe/team. <strong>Gli studenti NON possono richiedere Canva for Education gratuito autonomamente.</strong></li>
+      </ul>
+      <h3>🎯 Registrazione al primo accesso (consigliata)</h3>
+      <p>Se è la tua prima volta su Canva, registra l'account con <strong>la mail della scuola</strong> (non una mail personale) per aumentare la probabilità di <strong>verifica immediata</strong> dell'idoneità Education.</p>
+      <ol class="steps">
+        <li>Apri <a href="https://www.canva.com/education/" target="_blank" rel="noopener">Canva for Education — Get Verified</a>.</li>
+        <li>Clicca <em>Get Verified</em> e crea l'account con la <strong>mail istituzionale</strong> (o accesso Google/Microsoft della scuola).</li>
+        <li>Indica <em>Paese</em> e <em>Scuola</em>, poi completa la verifica (se richiesto, carica un documento tra quelli indicati sotto).</li>
+      </ol>
+
+      <h2 id="arrivare">2) Arrivare alla pagina corretta</h2>
+      <p>Puoi cercare su Google <em>"Canva Education"</em> e aprire il risultato ufficiale, oppure usare il pulsante in alto o questo link: <a href="https://www.canva.com/education/" target="_blank" rel="noopener">canva.com/education</a> ↗</p>
+
+      <h2 id="chi">3) Chi può richiederlo</h2>
+      <ul class="doclist">
+        <li>Docenti di scuola primaria e secondaria (inclusi istituti tecnici e professionali).</li>
+        <li>Validità della verifica: in genere <strong>3 anni</strong> (possibile ri-verifica successiva).</li>
+      </ul>
+
+      <h2 id="documenti">4) Documenti accettati (se la mail scolastica non è riconosciuta)</h2>
+      <ul class="doclist">
+        <li><strong>Tesserino/ID scolastico</strong> o badge.</li>
+        <li><strong>Abilitazione/licenza</strong> all'insegnamento.</li>
+        <li><strong>Contratto/lettera d'impiego</strong> (anche screenshot del portale ministeriale).</li>
+        <li><strong>Foto del registro elettronico</strong> che mostri chiaramente <em>nome docente</em> e <em>classe</em>.</li>
+        <li>Documento che accredita ufficialmente l'istituto.</li>
+      </ul>
+      <div class="callout warn" role="note">💡 <strong>Suggerimenti tecnici:</strong> caricare file <strong>PDF/JPG/PNG</strong>, nitidi e leggibili. Oscurare eventuali dati sensibili degli studenti non necessari.</div>
+
+      <h2 id="nuovo">5) Percorso A — Non hai ancora un account Canva</h2>
+      <ol class="steps">
+        <li>Apri <a href="https://www.canva.com/education/" target="_blank" rel="noopener">Canva for Education — Get Verified</a>.</li>
+        <li>Clicca <strong>Get Verified</strong> e crea l'account con <em>email scolastica</em> o Google/Microsoft della scuola.</li>
+        <li>Indica <em>Paese</em> e <em>Scuola</em>.</li>
+        <li>Se la mail scolastica è riconosciuta → <strong>attivazione immediata</strong>; altrimenti carica un documento dall'elenco sopra.</li>
+        <li>Attendi l'esito (spesso entro 24h; in alcuni periodi fino a 7 giorni).</li>
+      </ol>
+
+      <h2 id="esist">6) Percorso B — Hai già un account Canva (Free/Pro)</h2>
+      <ol class="steps">
+        <li>Accedi al tuo account.</li>
+        <li>Apri <a href="https://www.canva.com/education/" target="_blank" rel="noopener">Canva for Education — Get Verified</a> e avvia la verifica.</li>
+        <li>Se necessario, carica il documento di prova (vedi elenco).</li>
+        <li>L'account verrà <strong>aggiornato a Education</strong> senza perdere i progetti esistenti.</li>
+      </ol>
+
+      <h2 id="dopo">7) Dopo l'attivazione</h2>
+      <ul class="doclist">
+        <li><strong>Opzionale:</strong> creare <strong>classi</strong> e invitare studenti/colleghi tramite email, link o <em>Google Classroom</em>.</li>
+        <li>Accesso ai <strong>contenuti premium</strong> e strumenti di collaborazione.</li>
+      </ul>
+
+      <h2 id="faq">8) Domande rapide (FAQ)</h2>
+      <p><strong>Quanto dura l'idoneità?</strong> In genere 3 anni, con possibile ri-verifica.</p>
+      <p><strong>Se viene rifiutata la prova?</strong> Caricare una scansione più chiara o un documento alternativo dall'elenco.</p>
+      <p><strong>Posso cambiare email per usare quella scolastica?</strong> Sì, dalle impostazioni del profilo Canva, prima della verifica.</p>
+
+      <h2 id="stampa">9) Stampa / Esporta PDF</h2>
+      <p>Per distribuire la guida: clicca qui sotto e scegli "Stampa su PDF".</p>
+      <p><button class="btn secondary" onclick="window.print()">🖨️ Stampa / Salva come PDF</button></p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="panel" style="padding:20px">
+      <p>✨ Pagina creata dal Team Buone Pratiche dell'IIS MENDEL<br>
+      📍 Via Ferrazzi 15 — 20035 Villa Cortese (MI)</p>
+    </div>
+  </footer>
+</body>
+</html>
